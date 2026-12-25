@@ -54,7 +54,7 @@ Rectangle {
         color:root.category===modelData.key ? (Theme.isLight ? "#20000000":"#32ffffff"):entryArea.containsMouse ? Theme.isLight ? '#10000000':'#12ffffff':'transparent'
         RowLayout{anchors.fill:parent;anchors.leftMargin:8;anchors.rightMargin:8;spacing:9
          GalleryPngIcon{iconName:'category-'+entry.modelData.key;size:26;colored:true}
-         Text{Layout.fillWidth:true;text:entry.modelData.title;color:Theme.textPrimary;font.family:'SF Pro Text';font.pixelSize:13;elide:Text.ElideRight}
+         Text{Layout.fillWidth:true;text:entry.modelData.title;color:Theme.textPrimary;font.family:'SF Pro Text';font.pixelSize:13;wrapMode:Text.WordWrap;maximumLineCount:2;elide:Text.ElideRight}
         }
         MouseArea{id:entryArea;anchors.fill:parent;hoverEnabled:true;cursorShape:Qt.PointingHandCursor;onClicked:root.category=entry.modelData.key}
        }
